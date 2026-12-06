@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYO BELAJAR IKLAN! | Bahasa Indonesia Kelas VIII SMP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ==================== 1. HALAMAN PEMBUKA ==================== -->
+  <section id="welcomeScreen" class="welcome-screen active">
+    <div class="welcome-card">
+      <div class="top-badges">
+        <span class="badge-blue">📘 Bahasa Indonesia • Kelas VIII SMP</span>
+        <span class="badge-amber">✨ Kurikulum Merdeka</span>
+      </div>
+
+      <h1 class="hero-title">AYO BELAJAR <span>IKLAN!</span></h1>
+      <p class="hero-subtitle">Kenali, Pahami, dan Temukan Pesan dalam Iklan.</p>
+
+      <!-- Ilustrasi Poster Iklan Interaktif -->
+      <div class="poster-showcase">
+        <div class="mini-poster poster-orange">
+          <div class="mini-tag">KOMERSIAL</div>
+          <div class="mini-icon">🥤</div>
+          <strong>Es Jeruk Segar</strong>
+          <small>"Segarnya Bikin Semangat!"</small>
+        </div>
+        <div class="mini-poster poster-blue">
+          <div class="mini-tag">NONKOMERSIAL</div>
+          <div class="mini-icon">🌱</div>
+          <strong>Jaga Bumi Kita</strong>
+          <small>"Buang Sampah pada Tempatnya"</small>
+        </div>
+        <div class="mini-poster poster-yellow">
+          <div class="mini-tag">LAYANAN</div>
+          <div class="mini-icon">📚</div>
+          <strong>Gemar Membaca</strong>
+          <small>"Buku Membuka Jendela Dunia"</small>
+        </div>
+      </div>
+
+      <!-- Form Input Nama & Kelas -->
+      <form id="studentLoginForm" class="login-box">
+        <h3>📝 Identitas Peserta Didik</h3>
+        <div class="input-row">
+          <div class="form-group">
+            <label for="inputNama">Nama Lengkap</label>
+            <input type="text" id="inputNama" placeholder="Contoh: Nabila Azzahra" required autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="inputKelas">Kelas</label>
+            <select id="inputKelas" required>
+              <option value="">-- Pilih Kelas --</option>
+              <option value="VIII-A">VIII-A</option>
+              <option value="VIII-B">VIII-B</option>
+              <option value="VIII-C">VIII-C</option>
+              <option value="VIII-D">VIII-D</option>
+              <option value="VIII-E">VIII-E</option>
+              <option value="VIII-F">VIII-F</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-cta btn-block">
+          🚀 MULAI BELAJAR
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== 2 & 3. MENU UTAMA & APLIKASI ==================== -->
+  <div id="mainApp" class="app-shell hidden">
+    <header class="app-header">
+      <div class="brand-area">
+        <span class="brand-logo">📢</span>
+        <div>
+          <h2>AYO BELAJAR IKLAN!</h2>
+          <small>Bahasa Indonesia Kelas VIII SMP</small>
+        </div>
+      </div>
+      <div class="student-chip">
+        <span id="studentBadgeText">👤 Peserta Didik | VIII</span>
+        <button type="button" id="btnEditStudent" class="chip-btn">Ganti</button>
+      </div>
+    </header>
+
+    <!-- Menu Navigasi Interaktif -->
+    <nav class="nav-bar" aria-label="Menu Utama">
+      <button class="nav-item active" data-section="secPetunjuk">📖 Petunjuk Penggunaan</button>
+      <button class="nav-item" data-section="secTujuan">🎯 Tujuan Pembelajaran</button>
+      <button class="nav-item" data-section="secMateri">📚 Materi Pembelajaran</button>
+      <button class="nav-item" data-section="secGaleri">🖼️ Galeri Contoh Iklan</button>
+      <button class="nav-item" data-section="secVideo">🎬 Video Pembelajaran</button>
+      <button class="nav-item" data-section="secKuis">✍️ Kuis Interaktif</button>
+      <button class="nav-item" data-section="secHasil">🏆 Hasil Belajar</button>
+    </nav>
+
+    <main class="main-content">
+      <!-- ==================== 4 & 5. PETUNJUK PENGGUNAAN ==================== -->
+      <section id="secPetunjuk" class="content-section active">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge blue">📖</span>
+            <div>
+              <h2>Petunjuk Penggunaan Media</h2>
+              <p>Ikuti langkah mudah berikut agar belajarmu makin seru dan terarah!</p>
+            </div>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-num">1</div>
+              <h4>Baca Tujuan & Materi</h4>
+              <p>Mulailah dari <strong>Tujuan Pembelajaran</strong> lalu pelajari <strong>Materi Pembelajaran</strong> tentang pengertian, jenis, contoh, dan unsur iklan.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">2</div>
+              <h4>Amati Galeri & Video</h4>
+              <p>Perhatikan poster iklan di <strong>Galeri Contoh Iklan</strong> dan tonton <strong>Video Pembelajaran</strong>, lalu jawab pertanyaan refleksinya.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">3</div>
+              <h4>Kerjakan Kuis dengan Jujur</h4>
+              <p>Jawab 10 soal pada <strong>Kuis Interaktif</strong> secara mandiri dan teliti. Setiap jawaban benar bernilai 10 poin (maksimal 100).</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">4</div>
+              <h4>Cek Hasil & Rekap Nilai</h4>
+              <p>Setelah kuis selesai, lihat skor, predikat, dan pesan motivasi pada <strong>Hasil Belajar</strong>. Nilai akan dikirim otomatis ke rekap guru.</p>
+            </div>
+          </div>
+
+          <div class="islamic-note">
+            <strong>🕌 Adab & Nilai Karakter Belajar:</strong>
+            Kerjakan setiap latihan dan kuis dengan <strong>jujur</strong> dan <strong>bertanggung jawab</strong>. Biasakan bersikap <strong>teliti</strong> dan <strong>tabayyun</strong> (memeriksa kebenaran informasi) sebelum mempercayai promosi atau iklan apa pun, serta hindari penyampaian informasi yang mengandung kebohongan.
+          </div>
+
+          <div class="panel-footer">
+            <button class="btn btn-primary" onclick="goToSection('secTujuan')">Lanjut ke Tujuan Pembelajaran ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6 & 7. TUJUAN PEMBELAJARAN ==================== -->
+      <section id="secTujuan" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge amber">🎯</span>
+            <div>
+              <h2>Tujuan Pembelajaran</h2>
+              <p>Capaian Pembelajaran: Peserta didik memahami pengertian, jenis, dan contoh-contoh iklan.</p>
+            </div>
+          </div>
+
+          <p class="intro-lead">Setelah mengikuti pembelajaran menggunakan media ini, peserta didik mampu:</p>
+
+          <div class="objectives-list">
+            <div class="obj-item">
+              <span class="obj-check">1</span>
+              <div><strong>Menjelaskan pengertian iklan</strong> beserta fungsi utamanya dalam menyampaikan pesan kepada masyarakat.</div>
+            </div>
+            <div class="obj-item">
+              <span class="obj-check">2</span>
+              <div><strong>Mengidentifikasi jenis-jenis iklan</strong> berdasarkan tujuan dan bidangnya.</div>
+            </div>
+            <div class="obj-item">
+              <span class="obj-check">3</span>
+              <div><strong>Membedakan iklan komersial dan nonkomersial</strong> secara tepat.</div>
+            </div>
+            <div class="obj-item">
+              <span class="obj-check">4</span>
+              <div><strong>Mengidentifikasi contoh iklan dalam kehidupan sehari-hari</strong> yang dekat dengan lingkungan sekitar.</div>
+            </div>
+            <div class="obj-item">
+              <span class="obj-check">5</span>
+              <div><strong>Menjelaskan tujuan dan pesan yang disampaikan dalam iklan</strong> secara kritis, teliti, dan penuh sikap tabayyun.</div>
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <button class="btn btn-ghost" onclick="goToSection('secPetunjuk')">⬅️ Petunjuk</button>
+            <button class="btn btn-primary" onclick="goToSection('secMateri')">Mulai Materi Pembelajaran ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 8–14. MATERI PEMBELAJARAN ==================== -->
+      <section id="secMateri" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge orange">📚</span>
+            <div>
+              <h2>Materi Pembelajaran Iklan</h2>
+              <p>Ringkas, jelas, dan mudah dipahami untuk siswa kelas VIII SMP.</p>
+            </div>
+          </div>
+
+          <!-- Sub-tab Materi -->
+          <div class="subtab-bar">
+            <button class="subtab-btn active" onclick="renderMateriTab('pengertian', this)">A. Pengertian Iklan</button>
+            <button class="subtab-btn" onclick="renderMateriTab('jenis', this)">B. Jenis-Jenis Iklan</button>
+            <button class="subtab-btn" onclick="renderMateriTab('contoh', this)">C. Contoh Iklan</button>
+            <button class="subtab-btn" onclick="renderMateriTab('unsur', this)">D. Unsur-Unsur Iklan</button>
+          </div>
+
+          <div id="materiDynamicBox" class="materi-box"></div>
+
+          <div class="panel-footer">
+            <button class="btn btn-ghost" onclick="goToSection('secTujuan')">⬅️ Tujuan</button>
+            <button class="btn btn-primary" onclick="goToSection('secGaleri')">Lihat Galeri Contoh Iklan ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 15–18. GALERI CONTOH IKLAN ==================== -->
+      <section id="secGaleri" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge blue">🖼️</span>
+            <div>
+              <h2>Galeri Contoh Iklan</h2>
+              <p>Amati 6 poster iklan di bawah ini dan pelajari jenis, tujuan, pesan, serta penjelasannya!</p>
+            </div>
+          </div>
+
+          <!-- Filter Kategori -->
+          <div class="filter-row">
+            <button class="filter-chip active" onclick="filterGallery('semua', this)">Semua (6)</button>
+            <button class="filter-chip" onclick="filterGallery('Komersial', this)">Iklan Komersial</button>
+            <button class="filter-chip" onclick="filterGallery('Nonkomersial', this)">Iklan Nonkomersial</button>
+          </div>
+
+          <div id="galleryGrid" class="gallery-grid"></div>
+
+          <div class="panel-footer">
+            <button class="btn btn-ghost" onclick="goToSection('secMateri')">⬅️ Materi</button>
+            <button class="btn btn-primary" onclick="goToSection('secVideo')">Tonton Video Pembelajaran ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 19–21. VIDEO PEMBELAJARAN ==================== -->
+      <section id="secVideo" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge orange">🎬</span>
+            <div>
+              <h2>Video Pembelajaran Iklan</h2>
+              <p>Simak tayangan video berikut, lalu jawab pertanyaan refleksi di bawahnya!</p>
+            </div>
+          </div>
+
+          <div class="video-frame-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/9q-uuf6nnEE?si=eN60Vr8WJYQ0SxkG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+
+          <!-- Pertanyaan Refleksi Setelah Menonton Video -->
+          <div class="video-reflection-box">
+            <h3>🤔 Refleksi Setelah Menonton Video</h3>
+            <p>Tuliskan jawaban singkatmu setelah menyimak video pembelajaran iklan:</p>
+            <form id="videoReflectionForm">
+              <div class="form-group">
+                <label for="vidQ1">1. Pesan atau informasi penting apa yang kamu tangkap dari video tersebut?</label>
+                <textarea id="vidQ1" rows="2" placeholder="Contoh: Iklan membantu kita mengenal produk atau ajakan kebaikan..." required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="vidQ2">2. Mengapa kita perlu teliti dan bersikap tabayyun saat melihat iklan di media sosial atau poster?</label>
+                <textarea id="vidQ2" rows="2" placeholder="Contoh: Agar tidak mudah tertipu informasi yang melebih-lebihkan..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-secondary">💾 Simpan Refleksi Video</button>
+            </form>
+            <div id="videoRefFeedback" class="alert-box success hidden">
+              ✅ Refleksi videomu sudah tersimpan! Yuk lanjut ke Kuis Interaktif.
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <button class="btn btn-ghost" onclick="goToSection('secGaleri')">⬅️ Galeri Iklan</button>
+            <button class="btn btn-primary" onclick="goToSection('secKuis')">Kerjakan Kuis Interaktif ➡️</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 22–25. KUIS INTERAKTIF ==================== -->
+      <section id="secKuis" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge amber">✍️</span>
+            <div>
+              <h2>Kuis Interaktif Iklan</h2>
+              <p>10 soal pilihan ganda • Tiap jawaban benar bernilai 10 poin (Nilai maksimal: 100).</p>
+            </div>
+          </div>
+
+          <div class="quiz-progress-wrap">
+            <div class="quiz-meta-line">
+              <span>Soal <strong id="quizCurrentNum">1</strong> / 10</span>
+              <span>Skor Sementara: <strong id="quizLiveScore">0</strong></span>
+            </div>
+            <div class="progress-track">
+              <div id="quizProgressBar" class="progress-fill" style="width: 10%;"></div>
+            </div>
+          </div>
+
+          <div id="quizQuestionArea" class="quiz-card">
+            <p id="quizQuestionText" class="quiz-question"></p>
+            <div id="quizOptionsList" class="quiz-options"></div>
+          </div>
+
+          <!-- Umpan Balik & Pembahasan -->
+          <div id="quizFeedbackArea" class="feedback-card hidden">
+            <h4 id="quizFeedbackTitle"></h4>
+            <p id="quizFeedbackDesc"></p>
+            <button type="button" id="btnNextQuiz" class="btn btn-primary" onclick="handleNextQuiz()">
+              Soal Berikutnya ➡️
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 26–31. HASIL BELAJAR, REKAP NILAI & PENUTUP ==================== -->
+      <section id="secHasil" class="content-section">
+        <div class="panel-card">
+          <div class="section-header">
+            <span class="icon-badge blue">🏆</span>
+            <div>
+              <h2>Hasil Belajar & Rekap Nilai</h2>
+              <p>Ringkasan capaian belajarmu serta status pengiriman otomatis ke Google Spreadsheet.</p>
+            </div>
+          </div>
+
+          <!-- Jika siswa membuka tab Hasil sebelum menyelesaikan kuis -->
+          <div id="noResultNotice" class="alert-box info">
+            ℹ️ Kamu belum menyelesaikan Kuis Interaktif. Silakan kerjakan kuis terlebih dahulu pada menu <strong>Kuis Interaktif</strong> agar nilai dan predikat muncul di sini.
+          </div>
+
+          <!-- Tampilan Hasil Setelah Kuis Selesai -->
+          <div id="resultDetailBox" class="hidden">
+            <div class="result-banner">
+              <div class="result-trophy" id="resultEmoji">🏆</div>
+              <h3 id="resultStudentName">-</h3>
+              <p id="resultStudentClass">-</p>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-tile green">
+                <span>Jawaban Benar</span>
+                <strong id="statBenar">0</strong>
+              </div>
+              <div class="stat-tile red">
+                <span>Jawaban Salah</span>
+                <strong id="statSalah">0</strong>
+              </div>
+              <div class="stat-tile blue">
+                <span>Nilai Akhir</span>
+                <strong id="statNilai">0</strong>
+              </div>
+              <div class="stat-tile amber">
+                <span>Predikat</span>
+                <strong id="statPredikat">-</strong>
+              </div>
+            </div>
+
+            <div id="motivationBox" class="motivation-card"></div>
+
+            <!-- Status Pengiriman Otomatis ke Google Spreadsheet -->
+            <div id="sheetSendStatus" class="sheet-status pending">
+              ⏳ Mengirim hasil nilai ke Google Spreadsheet...
+            </div>
+          </div>
+
+          <!-- ==================== 30–31. HALAMAN PENUTUP ==================== -->
+          <div class="closing-box">
+            <h3>🌟 Penutup & Kesimpulan Pembelajaran</h3>
+            <p class="closing-thanks">
+              Terima kasih telah belajar dengan penuh semangat dan kejujuran hari ini!
+            </p>
+            <p>
+              <strong>Kesimpulan:</strong> Iklan adalah pesan persuasif melalui media tertentu untuk memperkenalkan atau mengajak masyarakat terhadap produk, jasa, maupun gagasan. Secara umum iklan terbagi menjadi <strong>iklan komersial</strong> (bertujuan memperoleh keuntungan/penjualan) dan <strong>iklan nonkomersial</strong> (bertujuan mengajak kebaikan bersama). Setiap iklan memiliki unsur penting seperti merek/produk, kalimat persuasif, gambar/ilustrasi, informasi pesan, dan slogan.
+            </p>
+            <p class="closing-motto">
+              💡 <strong>Pesan Motivasi:</strong> Teruslah membaca, berkarya, dan bersikap kritis! Jadilah generasi cerdas yang selalu mengedepankan kejujuran, tanggung jawab, serta sikap <em>tabayyun</em> sebelum mempercayai setiap informasi.
+            </p>
+
+            <div class="closing-actions">
+              <button type="button" class="btn btn-cta" onclick="restartQuizSession()">🔄 Ulangi Kuis</button>
+              <button type="button" class="btn btn-secondary" onclick="goToSection('secPetunjuk')">🏠 Kembali ke Menu Utama</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Media Pembelajaran Interaktif • Bahasa Indonesia Kelas VIII SMP • Materi Iklan</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
